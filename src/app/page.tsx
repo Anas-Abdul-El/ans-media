@@ -1,9 +1,12 @@
-import Image from "next/image";
+import HeroSection from "@/components/home/HeroSection";
+import Services from "@/components/services/Services";
 
 export default function Home() {
   return (
-    <main>
+    <main className="relative z-10 overflow-hidden bg-linear-to-br from-black via-gray-950 to-black ">
+      <HeroSection />
 
+      <Services />
     </main>
   );
 }
