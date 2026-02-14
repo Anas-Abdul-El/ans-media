@@ -1,6 +1,8 @@
 import Features from "@/components/features/Features";
+import { Footer } from "@/components/footer/Footer";
 import HeroSection from "@/components/home/HeroSection";
 import Services from "@/components/services/Services";
+import { Stats } from "@/components/stats/Stats";
 
 export default function Home() {
   return (
@@ -10,6 +12,10 @@ export default function Home() {
       <Services />
 
       <Features />
+
+      <Stats />
+
+      <Footer />
     </main>
   );
 }
