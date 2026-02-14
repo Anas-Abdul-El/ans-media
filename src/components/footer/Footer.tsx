@@ -63,7 +63,7 @@ export function Footer() {
 
                     <div className="border-t border-violet-500/20 pt-8 text-center text-white/60">
                         <p>&copy; 2026 ANS Media. All rights reserved.</p>
-                        <p>Note: there is no one of this links work cause this webiste only for markiting stuff, its not a real website</p>
+                        <p>Note: there is no one of this links work cause this website only for markiting stuff, its not a real website</p>
                     </div>
                 </div>
             </div>
