@@ -24,7 +24,7 @@ export default function NotFound() {
                         transition={{ duration: 0.8 }}
                         className="relative mb-8"
                     >
-                        <div className="text-[200px] md:text-[300px] font-bold leading-none bg-gradient-to-br from-violet-400 via-violet-600 to-violet-800 bg-clip-text text-transparent">
+                        <div className="text-[160px] md:text-[300px] font-bold leading-none bg-gradient-to-br from-violet-400 via-violet-600 to-violet-800 bg-clip-text text-transparent">
                             404
                         </div>
 
@@ -87,12 +87,10 @@ export default function NotFound() {
                         className="mt-8 text-white/60"
                     >
                         <p className="mb-4">You might want to check out:</p>
-                        <div className="flex flex-wrap gap-4 justify-center">
+                        <div className="flex flex-wrap gap-4 justify-center mb-5">
+                            <span className="text-white/30">•</span>
                             <Link href="/" className="hover:text-violet-400 transition-colors">Home</Link>
                             <span className="text-white/30">•</span>
-                            <a href="#services" className="hover:text-violet-400 transition-colors">Services</a>
-                            <span className="text-white/30">•</span>
-                            <a href="#contact" className="hover:text-violet-400 transition-colors">Contact</a>
                         </div>
                     </motion.div>
                 </div>
