@@ -1,3 +1,4 @@
+import Features from "@/components/features/Features";
 import HeroSection from "@/components/home/HeroSection";
 import Services from "@/components/services/Services";
 
@@ -7,6 +8,8 @@ export default function Home() {
       <HeroSection />
 
       <Services />
+
+      <Features />
     </main>
   );
 }

@@ -7,13 +7,21 @@ export default function HeroSection() {
         <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
             {/* Animated gradient background */}
             <div className="absolute inset-0 -z-10">
-                <div className="absolute top-0 left-0 w-125h-125 bg-violet-600/20 rounded-full blur-[120px] animate-pulse"></div>
+                <div className="absolute top-0 left-0 w-125 h-125 bg-violet-600/20 rounded-full blur-[120px] animate-pulse"></div>
                 <div className="absolute top-1/4 right-0 w-150 h-150 bg-violet-500/25 rounded-full blur-[120px] animate-pulse delay-1000"></div>
                 <div className="absolute bottom-0 left-1/3 w-100 h-100 bg-violet-700/15 rounded-full blur-[120px] animate-pulse delay-500"></div>
             </div>
 
+            {/* Grid pattern overlay */}
+            <div className="absolute inset-0 -z-10 opacity-20">
+                <div className="absolute inset-0" style={{
+                    backgroundImage: `linear-gradient(rgba(139, 92, 246, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(139, 92, 246, 0.1) 1px, transparent 1px)`,
+                    backgroundSize: '50px 50px'
+                }}></div>
+            </div>
+
             <div className="container mx-auto px-6 z-10">
-                <div className="text-center">
+                <div className="text-center max-w-5xl mx-auto mb-0 mt-10 lg:mt-0 sm:mb-10">
                     <motion.div
                         initial={{ opacity: 0, scale: 0.9 }}
                         animate={{ opacity: 1, scale: 1 }}
@@ -37,7 +45,7 @@ export default function HeroSection() {
                         initial={{ opacity: 0, y: 30 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8, delay: 0.4 }}
-                        className="text-2xl md:text-3xl text-white/80 mb-12 max-w-3xl mx-auto"
+                        className="text-2xl md:text-3xl text-white/80 mb-12 max-w-3xl mx-auto leading-relaxed"
                     >
                         We craft exceptional digital experiences that transform your vision into stunning, high-performance websites
                     </motion.p>
@@ -46,7 +54,7 @@ export default function HeroSection() {
                         initial={{ opacity: 0, y: 30 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8, delay: 0.6 }}
-                        className="flex flex-col sm:flex-row gap-4 justify-center items-center"
+                        className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16"
                     >
                         <button className="group backdrop-blur-md bg-violet-600 hover:bg-violet-700 border border-violet-500/50 text-white px-8 py-4 rounded-full transition-all duration-300 flex items-center gap-2 shadow-lg shadow-violet-500/25 hover:shadow-2xl hover:shadow-violet-500/40 hover:scale-105">
                             Get Started
@@ -56,6 +64,38 @@ export default function HeroSection() {
                             View Our Work
                         </button>
                     </motion.div>
+
+                    {/* Floating feature cards */}
+                    <motion.div
+                        initial={{ opacity: 0, y: 40 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 0.8, delay: 0.8 }}
+                        className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto"
+                    >
+                        <motion.div
+                            whileHover={{ y: -10, scale: 1.02 }}
+                            className="backdrop-blur-xl bg-white/5 border border-violet-500/20 rounded-2xl p-6 shadow-xl cursor-pointer"
+                        >
+                            <div className="text-4xl font-bold text-violet-400 mb-2">200+</div>
+                            <div className="text-white/70">Projects Delivered</div>
+                        </motion.div>
+
+                        <motion.div
+                            whileHover={{ y: -10, scale: 1.02 }}
+                            className="backdrop-blur-xl bg-white/5 border border-violet-500/20 rounded-2xl p-6 shadow-xl cursor-pointer"
+                        >
+                            <div className="text-4xl font-bold text-violet-400 mb-2">150+</div>
+                            <div className="text-white/70">Happy Clients</div>
+                        </motion.div>
+
+                        <motion.div
+                            whileHover={{ y: -10, scale: 1.02 }}
+                            className="backdrop-blur-xl bg-white/5 border border-violet-500/20 rounded-2xl p-6 shadow-xl cursor-pointer"
+                        >
+                            <div className="text-4xl font-bold text-violet-400 mb-2">99%</div>
+                            <div className="text-white/70">Satisfaction Rate</div>
+                        </motion.div>
+                    </motion.div>
                 </div>
             </div>
 
@@ -64,7 +104,7 @@ export default function HeroSection() {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 1, delay: 1 }}
-                className="absolute bottom-10 left-1/2 -translate-x-1/2"
+                className="absolute bottom-6 left-1/2 -translate-x-1/2 hidden lg:block"
             >
                 <motion.div
                     animate={{ y: [0, 10, 0] }}

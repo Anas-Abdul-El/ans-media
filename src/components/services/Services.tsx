@@ -32,7 +32,7 @@ const services = [
 
 function Services() {
     return (
-        <section className="h-screen w-screen text-white p-7">
+        <section className="min-h-screen w-screen text-white p-7">
             <div className="w-8/10 mx-auto text-center mt-30">
                 <h1 className=" capitalize font-bold text-5xl">what we do</h1>
                 <p className="text-gray-400 mt-3 text-xl">We provide comprehensive web solutions tailored to your business needs</p>
